@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python divorce_monte_carlo.py)",
+      "Bash(python3 divorce_monte_carlo.py)",
+      "Bash(where py:*)",
+      "Bash(py --version)",
+      "Read(//c/Users/kellyja/AppData/Local/Programs/**)",
+      "Read(//c/Users/kellyja/**)",
+      "Read(//c/ProgramData/Miniconda3/**)",
+      "Read(//c/ProgramData/Anaconda3/**)",
+      "Bash(/c/Users/kellyja/AppData/Local/anaconda3/python.exe divorce_monte_carlo.py)",
+      "Bash(/c/Users/kellyja/AppData/Local/anaconda3/python.exe -c ':*)",
+      "Bash(echo \"Exit: $?\")"
+    ]
+  }
+}
